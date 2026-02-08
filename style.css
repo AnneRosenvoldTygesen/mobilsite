@@ -1,0 +1,291 @@
+/*************** Reset - må ikke ændres *********************/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/************* fonts ***************/
+
+.content {
+  font-family: "Roboto Flex", sans-serif;
+}
+
+@font-face {
+  font-family: "anaheimregular";
+  src:
+    url("anaheim-regular-webfont.woff2") format("woff2"),
+    url("anaheim-regular-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+/************ farver **************/
+.color1 {
+  color: #efecc8;
+}
+.color2 {
+  color: #401801;
+}
+.color3 {
+  color: #9e9dff;
+}
+.color4 {
+  color: red;
+}
+
+/********** generel styling *******/
+body {
+  max-width: 70ch;
+  margin: 0 auto;
+  padding: 0 20px;
+  background-color: #fffcde;
+}
+
+h1 {
+  font-family: "anaheimregular", sans-serif;
+  font-size: 3.5rem;
+  font-weight: 400;
+  color: #401801;
+}
+h2 {
+  font-family: "Roboto Flex", sans-serif;
+  font-size: 2rem;
+  font-weight: 500;
+  color: #02172c;
+}
+h3 {
+  font-family: "Roboto Flex", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 200;
+  color: red;
+}
+
+body p {
+  font-family: "Roboto Flex", sans-serif;
+  font-size: 1rem;
+  color: #4e38ff;
+}
+
+footer {
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
+
+footer p {
+  color: #401801;
+}
+
+/*********** forside index **************/
+.forside h1 {
+  margin-top: 40px;
+}
+
+.forside p {
+  margin-top: 20px;
+}
+
+.forside .forside_anker {
+  font-size: 1.4rem;
+  color: red;
+  display: block;
+  margin-top: 30px;
+}
+
+.forside .forsideimg1 {
+  width: 500px;
+  margin-top: 30px;
+}
+
+.forside h2 {
+  margin-top: 25px;
+}
+
+.forside dl {
+  width: 500px;
+  margin-top: 30px;
+  color: red;
+}
+
+dt {
+  font-size: 1.3rem;
+}
+
+dd {
+  font-size: 1rem;
+}
+
+.forside .forsideimg2 {
+  width: 500px;
+  margin-top: 30px;
+}
+
+/*********** min_computer *********/
+
+.mincomputer h1 {
+  margin-top: 40px;
+}
+
+.mincomputer img {
+  width: 500px;
+  margin-top: 20px;
+}
+
+.mincomputer .h2type {
+  margin-top: 30px;
+}
+.mincomputer p {
+  margin-top: 10px;
+}
+.mincomputer .h2specifikationer {
+  margin-top: 25px;
+}
+
+/************ operativesystemer **********/
+.operativesystemer h1 {
+  margin-top: 40px;
+}
+.operativesystemer .imgmac {
+  width: 500px;
+  margin-top: 30px;
+}
+.operativesystemer h2 {
+  margin-top: 10px;
+}
+.operativesystemer p {
+  margin-top: 10px;
+}
+
+.operativesystemer .imgwindows {
+  width: 500px;
+  margin-top: 50px;
+}
+.operativesystemer .imgtablets {
+  width: 500px;
+  margin-top: 50px;
+}
+
+/************ komponenter **********/
+.komponenter h1 {
+  margin-top: 40px;
+}
+
+.komponenter .imgprocessor {
+  width: 500px;
+  margin-top: 20px;
+}
+.komponenter .h2vigtigekomponenter {
+  margin-top: 20px;
+}
+
+.komponenter .p1 {
+  margin-top: 15px;
+}
+
+.komponenter .p5 {
+  margin-top: 15px;
+}
+
+.komponenter .p6 {
+  margin-top: 15px;
+}
+
+.komponenter .imggrafikkort {
+  width: 500px;
+  margin-top: 25px;
+}
+
+.komponenter .imgluft {
+  width: 500px;
+  margin-top: 35px;
+}
+.komponenter .h2køling {
+  margin-top: 15px;
+}
+
+.komponenter .h3luftkøling {
+  margin-top: 15px;
+}
+
+.komponenter .p2 {
+  margin-top: 5px;
+}
+
+.komponenter .h3vandkøling {
+  margin-top: 20px;
+}
+
+.komponenter .p3 {
+  margin-top: 5px;
+}
+
+.komponenter .imgvandkøling {
+  width: 500px;
+  margin-top: 15px;
+}
+
+.komponenter .imgmotherboard1 {
+  width: 500px;
+  margin-top: 35px;
+}
+
+.komponenter .h2motherhood {
+  margin-top: 20px;
+}
+
+.komponenter .p4 {
+  margin-top: 15px;
+}
+
+.komponenter .imgmotherboard2 {
+  width: 500px;
+  margin-top: 30px;
+}
+
+/********* Galleri *******/
+.galleri h1 {
+  margin-top: 25px;
+}
+
+.galleri h2 {
+  margin-top: 20px;
+}
+
+.galleri p {
+  margin-top: 10px;
+}
+.galleri .imgbilled1 {
+  width: 500px;
+  margin-top: 30px;
+}
+
+.galleri .imgbilled2 {
+  width: 500px;
+  margin-top: 30px;
+}
+
+.galleri .imgbilled3 {
+  width: 500px;
+  margin-top: 30px;
+}
+
+.galleri .imgbilled4 {
+  width: 500px;
+  margin-top: 30px;
+}
+
+.galleri .imgbilled5 {
+  width: 500px;
+  margin-top: 30px;
+}
+
+.galleri .imgbilled6 {
+  width: 500px;
+  margin-top: 30px;
+}
